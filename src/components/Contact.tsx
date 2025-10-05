@@ -5,6 +5,7 @@ import { Textarea } from "@/components/ui/textarea";
 import { Mail, Download, Send } from "lucide-react";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faKaggle, faGithub, faLinkedin } from "@fortawesome/free-brands-svg-icons";
+import { faEnvelope } from "@fortawesome/free-solid-svg-icons";
 import { useToast } from "@/hooks/use-toast";
 
 const Contact = () => {
@@ -36,7 +37,7 @@ const Contact = () => {
 
   const contactMethods = [
     {
-      icon: Mail,
+      icon: faEnvelope,
       label: "Email",
       value: "avanishsingh4318@gmail.com",
       href: "mailto:avanishsingh4318@gmail.com",
